@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Business & MSME Loan | CASHBULL CAPITAL — Grow Your Vyapar</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Crisp Financial Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+ <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#061733',
+                            900: '#002D72',
+                            800: '#0A2540',
+                            700: '#133C7A',
+                            50: '#EEF4FC',
+                        },
+                        emerald: {
+                            500: '#28A745',
+                            600: '#16A34A',
+                            700: '#15803D',
+                            50: '#EAF9EE',
+                        },
+                        crimson: {
+                            500: '#E11D48',
+                            600: '#DC2626',
+                            50: '#FEF2F2',
+                        },
+                        amber: {
+                            500: '#F59E0B',
+                            50: '#FEF3C7',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+	 .hero-art {
+                position: relative;
+                z-index: 1;
+                min-height: 340px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .hero-art img {
+                width: 100%;
+                max-width: 520px;
+                border-radius: 26px;
+                object-fit: cover;
+                box-shadow: 0 25px 60px #153e7025;
+            }
+            .float-card {
+                position: absolute;
+                background: white;
+                padding: 15px 19px;
+                border-radius: 14px;
+                box-shadow: 0 12px 35px #19375b20;
+                font-weight: 800;
+				font-size: 9px;
+    display: block;
+    letter-spacing: 2px;
+    color: #718096;
+    margin-top: -5px;
+            }
+            .float-card small {
+                display: block;
+                color: var(--muted);
+                font-weight: 500;
+            }
+            .fc1 {
+                left: -8px;
+                bottom: 25px;
+            }
+            .fc2 {
+                right: 0;
+                top: 25px;
+            }
+        /* Custom Range Slider Styling */
+        input[type="range"].fintech-slider {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 100%;
+            height: 6px;
+            background: #E2E8F0;
+            border-radius: 999px;
+            outline: none;
+        }
+        input[type="range"].fintech-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #28A745;
+            border: 4px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0, 45, 114, 0.25);
+            cursor: pointer;
+            transition: transform 0.15s ease;
+        }
+        input[type="range"].fintech-slider::-webkit-slider-thumb:hover {
+            transform: scale(1.12);
+        }
+        input[type="range"].fintech-slider::-moz-range-thumb {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #28A745;
+            border: 4px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0, 45, 114, 0.25);
+            cursor: pointer;
+        }
+
+        /* Subtle Bank Ticker Animation */
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: flex;
+            width: max-content;
+            animation: marquee 32s linear infinite;
+        }
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- ==================== TOP NAVBAR ==================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="bg-white p-1.5 rounded-xl border border-slate-200 shadow-sm">
+          <img src="logo.png" alt="Cashbull Capital" class="h-10 w-auto object-contain" />
+        </div>
+        <div>
+          <span class="block text-lg font-extrabold tracking-tight text-[#002D72] leading-none">CASHBULL</span>
+          <span class="block text-[10px] font-bold tracking-widest text-[#E11D48] uppercase mt-0.5">Capital Research</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-700">
+        <a href="index.html" class="hover:text-[#002D72] transition">Home</a>
+        <a href="index.html#about" class="hover:text-[#002D72] transition">About Us</a>
+		<div class="relative group py-6">
+                        <a href="index.html#products-section" class="hover:text-emerald-600 transition flex items-center gap-1.5">
+                            Loans <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-hover:rotate-180 transition-transform"></i>
+                        </a>
+                        <!-- Mega Dropdown -->
+                        <div class="absolute left-0 top-full w-72 bg-white rounded-2xl shadow-xl border border-slate-100 p-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-2 group-hover:translate-y-0">
+                            <button onclick="openEligibilityModal('Personal Loan')" class="w-full text-left flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition">
+                                <div class="w-9 h-9 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center"><i class="fa-solid fa-user-check"></i></div>
+                                <div>
+                                    <div class="text-navy-900 font-semibold text-sm"><a href="personalloan.html"> Personal Loan </a></div>
+                                    
+                                </div>
+                            </button>
+                            
+                            <button onclick="openEligibilityModal('Business Loan')" class="w-full text-left flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition">
+                                <div class="w-9 h-9 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center"><i class="fa-solid fa-briefcase"></i></div>
+                                <div>
+                                   <div class="text-navy-900 font-semibold text-sm"><a href="Businessloan.html"> Business Loan </a></div>
+                                   
+                                </div>
+                            </button>
+                           
+                        </div>
+                    </div>
+					  <a href="index.html#loan-schemes" class="hover:text-[#002D72] transition">Loan Schemes</a>
+        <a href="#emi-calculator" class="hover:text-[#002D72] transition">EMI Calculator</a>
+        <a href="contact.html" class="hover:text-[#002D72] transition">Help & Support</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:+919772806777" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-[#002D72]/20 bg-blue-50/70 text-[#002D72] text-sm font-bold hover:bg-blue-100 transition">
+          <span>📞</span> +91-9772806777
+        </a>
+        <a href="https://cashbull.in/login" class="hidden sm:inline-flex px-5 py-2.5 rounded-xl bg-[#002D72] hover:bg-[#001F52] text-white text-sm font-bold shadow-md transition">
+         Login
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="relative bg-gradient-to-br from-[#002D72] via-[#001F52] to-slate-900 text-white py-16 md:py-22 overflow-hidden">
+    <div class="absolute -top-24 -right-24 w-80 h-80 bg-[#28A745]/20 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-[#E11D48]/20 rounded-full blur-3xl"></div>
+
+    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-emerald-300 text-xs font-bold uppercase tracking-wider mb-5">
+        <span class="w-2 h-2 rounded-full bg-[#28A745]"></span>
+        MSME • Shopkeeper • Vyapar Growth Finance
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-extrabold leading-tight mb-5">
+        Fast & Collateral-Free <span class="text-emerald-400">Business Loan</span> To Scale Your Enterprise
+      </h1>
+
+      <p class="text-slate-300 text-base md:text-lg leading-relaxed mb-10 max-w-3xl mx-auto">
+        Expand your shop, purchase new stock, upgrade machinery, or boost working capital with customized business loans from <strong>₹50,000 up to ₹50 Lakhs</strong>—backed by transparent terms and doorstep KYC in Jaipur.
+      </p>
+
+      <!-- Key Highlights Strip -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto mb-10">
+        <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-5 border border-white/15">
+          <p class="text-xs text-slate-300">Interest Rate</p>
+          <p class="text-2xl font-extrabold text-emerald-400 mt-1">11.25% p.a.*</p>
+          <p class="text-xs text-slate-400 mt-0.5">Competitive MSME Rates</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-5 border border-white/15">
+          <p class="text-xs text-slate-300">Loan Amount</p>
+          <p class="text-2xl font-extrabold text-white mt-1">₹50K – ₹50L</p>
+          <p class="text-xs text-slate-400 mt-0.5">Unsecured & Secured Options</p>
+        </div>
+        <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-5 border border-white/15">
+          <p class="text-xs text-slate-300">Flexible Tenure</p>
+          <p class="text-2xl font-extrabold text-rose-400 mt-1">12 – 60 Mos</p>
+          <p class="text-xs text-slate-400 mt-0.5">Easy Monthly / Weekly Kist</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-center gap-4">
+        <a href="#emi-calculator" class="px-7 py-3.5 rounded-xl bg-[#28A745] hover:bg-emerald-600 text-white font-bold text-sm shadow-lg transition">
+          Calculate Business EMI →
+        </a>
+        <a href="tel:+919772806777" class="px-7 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold text-sm transition">
+          📞 Speak With Business Advisor
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TAILORED BUSINESS LOAN SOLUTIONS ==================== -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-blue-50 text-[#002D72] text-xs font-bold uppercase tracking-wider mb-3">
+          Tailored For Every Business
+        </span>
+        <h2 class="text-3xl font-extrabold text-slate-900">Business Loan Solutions We Offer</h2>
+        <p class="text-sm text-slate-600 mt-2">From local retail shopkeepers to growing MSMEs and women entrepreneurs—find the right capital support.</p>
+      </div>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/70 hover:border-[#002D72]/40 transition">
+          <div class="w-12 h-12 rounded-2xl bg-[#002D72]/10 text-[#002D72] flex items-center justify-center text-2xl mb-4">🏪</div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Shopkeeper & Vyapar Loan</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Quick working capital for kirana stores, garment shops, wholesalers, and local retailers.</p>
+        </div>
+
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/70 hover:border-[#28A745]/40 transition">
+          <div class="w-12 h-12 rounded-2xl bg-[#28A745]/10 text-[#28A745] flex items-center justify-center text-2xl mb-4">🏭</div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">MSME & Machinery Loan</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Upgrade equipment, expand workshop capacity, or fulfill large B2B orders smoothly.</p>
+        </div>
+
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/70 hover:border-[#E11D48]/40 transition">
+          <div class="w-12 h-12 rounded-2xl bg-[#E11D48]/10 text-[#E11D48] flex items-center justify-center text-2xl mb-4">👩‍💼</div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Mahila Udyami Loan</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Dedicated micro-enterprise funding for women-led businesses, boutiques, parlours, and home ventures.</p>
+        </div>
+
+        <div class="p-6 rounded-3xl bg-slate-50 border border-slate-200/70 hover:border-[#002D72]/40 transition">
+          <div class="w-12 h-12 rounded-2xl bg-[#002D72]/10 text-[#002D72] flex items-center justify-center text-2xl mb-4">📦</div>
+          <h3 class="font-bold text-slate-900 text-base mb-1.5">Stock & Seasonal Finance</h3>
+          <p class="text-xs text-slate-600 leading-relaxed">Stock up ahead of festive and wedding seasons with fast 48-hour sanction and disbursal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== INTERACTIVE BUSINESS LOAN EMI CALCULATOR ==================== -->
+  <section id="emi-calculator" class="py-16 bg-slate-50 border-y border-slate-200/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="inline-block px-3.5 py-1 rounded-full bg-emerald-50 text-[#28A745] text-xs font-bold uppercase tracking-wider mb-2">
+          Plan Your Cash Flow
+        </span>
+        <h2 class="text-3xl font-extrabold text-slate-900">Business Loan EMI Calculator</h2>
+        <p class="text-sm text-slate-600 mt-1">Slide to estimate your monthly EMI and total interest outflow before applying.</p>
+      </div>
+
+      <div class="bg-white rounded-3xl shadow-xl border border-slate-100 p-7 md:p-10 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        
+        <!-- Left Sliders -->
+        <div class="lg:col-span-7 space-y-7">
+          <!-- Loan Amount -->
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <label class="text-sm font-bold text-slate-700">Business Loan Amount</label>
+              <span id="loanAmtDisplay" class="px-3.5 py-1 rounded-lg bg-blue-50 text-[#002D72] font-extrabold text-base">₹5,00,000</span>
+            </div>
+            <input type="range" id="loanAmtRange" min="50000" max="5000000" step="10000" value="500000" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer" />
+            <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+              <span>₹50,000</span>
+              <span>₹25 Lakhs</span>
+              <span>₹50 Lakhs</span>
+            </div>
+          </div>
+
+          <!-- Interest Rate -->
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <label class="text-sm font-bold text-slate-700">Interest Rate (% p.a.)</label>
+              <span id="rateDisplay" class="px-3.5 py-1 rounded-lg bg-emerald-50 text-[#28A745] font-extrabold text-base">12.5%</span>
+            </div>
+            <input type="range" id="rateRange" min="11" max="24" step="0.25" value="12.5" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer" />
+            <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+              <span>11%</span>
+              <span>17.5%</span>
+              <span>24%</span>
+            </div>
+          </div>
+
+          <!-- Tenure -->
+          <div>
+            <div class="flex justify-between items-center mb-2">
+              <label class="text-sm font-bold text-slate-700">Repayment Tenure (Months)</label>
+              <span id="tenureDisplay" class="px-3.5 py-1 rounded-lg bg-rose-50 text-[#E11D48] font-extrabold text-base">36 Months (3 Yrs)</span>
+            </div>
+            <input type="range" id="tenureRange" min="12" max="60" step="6" value="36" class="w-full h-2 bg-slate-200 rounded-lg cursor-pointer" />
+            <div class="flex justify-between text-[11px] text-slate-400 mt-1">
+              <span>12 Mos (1 Yr)</span>
+              <span>36 Mos (3 Yrs)</span>
+              <span>60 Mos (5 Yrs)</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Result Card -->
+        <div class="lg:col-span-5 bg-gradient-to-br from-[#002D72] to-slate-900 text-white rounded-3xl p-7 shadow-lg">
+          <p class="text-xs uppercase tracking-wider text-slate-300 font-semibold">Estimated Monthly Business EMI</p>
+          <p id="emiResult" class="text-4xl font-extrabold text-emerald-400 mt-1 mb-6">₹16,727</p>
+
+          <div class="space-y-3 text-sm border-t border-white/15 pt-5">
+            <div class="flex justify-between">
+              <span class="text-slate-300">Principal Loan Amount:</span>
+              <span id="principalSummary" class="font-bold">₹5,00,000</span>
+            </div>
+            <div class="flex justify-between">
+              <span class="text-slate-300">Total Interest Payable:</span>
+              <span id="interestSummary" class="font-bold text-rose-300">₹1,02,172</span>
+            </div>
+            <div class="flex justify-between border-t border-white/15 pt-3 text-base">
+              <span class="font-semibold">Total Amount Payable:</span>
+              <span id="totalSummary" class="font-extrabold text-white">₹6,02,172</span>
+            </div>
+          </div>
+
+          <a href="contact.html" class="mt-6 block w-full text-center py-3 rounded-xl bg-[#28A745] hover:bg-emerald-600 text-white font-bold text-sm transition">
+            Connect With Jaipur Loan Desk →
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ELIGIBILITY & DOCUMENTS REQUIRED ==================== -->
+  <section class="py-16 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        
+        <!-- Eligibility Criteria -->
+        <div class="rounded-3xl p-8 bg-slate-50 border border-slate-200/80">
+          <span class="inline-block px-3 py-1 rounded-full bg-blue-100 text-[#002D72] text-xs font-bold uppercase tracking-wider mb-3">
+            Who Can Apply
+          </span>
+          <h3 class="text-2xl font-extrabold text-slate-900 mb-5">Business Loan Eligibility</h3>
+          <ul class="space-y-3.5 text-sm text-slate-700">
+            <li class="flex items-start gap-3">
+              <span class="text-[#28A745] font-extrabold">✓</span>
+              <span><strong>Eligible Entities:</strong> Proprietorships, Retail Shopkeepers, Traders, Partnerships, & MSMEs.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#28A745] font-extrabold">✓</span>
+              <span><strong>Applicant Age:</strong> 21 to 65 years at the time of loan maturity.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#28A745] font-extrabold">✓</span>
+              <span><strong>Business Vintage:</strong> Minimum 1 to 2 years of active business operations.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#28A745] font-extrabold">✓</span>
+              <span><strong>Turnover / Cash Flow:</strong> Regular banking transactions or verifiable daily/monthly shop sales.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#28A745] font-extrabold">✓</span>
+              <span><strong>Credit Profile:</strong> Clean repayment track record (micro-enterprise options available even without ITR).</span>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Required Documents -->
+        <div class="rounded-3xl p-8 bg-slate-50 border border-slate-200/80">
+          <span class="inline-block px-3 py-1 rounded-full bg-emerald-100 text-[#28A745] text-xs font-bold uppercase tracking-wider mb-3">
+            Simple Checklist
+          </span>
+          <h3 class="text-2xl font-extrabold text-slate-900 mb-5">Documents Required</h3>
+          <ul class="space-y-3.5 text-sm text-slate-700">
+            <li class="flex items-start gap-3">
+              <span class="text-[#002D72] font-extrabold">•</span>
+              <span><strong>Applicant KYC:</strong> PAN Card & Aadhaar Card of proprietor / partners / directors.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#002D72] font-extrabold">•</span>
+              <span><strong>Business Proof:</strong> Udyam Registration, GST Certificate, Shop Act License, or Trade License.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#002D72] font-extrabold">•</span>
+              <span><strong>Bank Statements:</strong> Last 6 to 12 months' Current or Savings account statement.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#002D72] font-extrabold">•</span>
+              <span><strong>Address Proof:</strong> Shop/Office Electricity Bill, Rent Agreement, or Property Tax receipt.</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-[#002D72] font-extrabold">•</span>
+              <span><strong>Financials (For Higher Ticket Loans):</strong> Latest 1–2 years' ITR with computation (if applicable).</span>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MICROFINANCE & CAPITAL FOOTER ==================== -->
+ 
+  <!-- ==================== MICROFINANCE FOOTER ==================== -->
+   <footer class="bg-navy-950 text-slate-300 pt-16 pb-8 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 pb-12 border-b border-navy-800">
+                
+                <!-- Brand Info with Cashbull Logo -->
+                <div class="col-span-2 lg:col-span-2 space-y-4 pr-4">
+                    <div class="flex items-center gap-3">
+                        <div class="bg-white p-2 rounded-xl shadow-md inline-flex items-center justify-center">
+                            <img src="logo.png" alt="Cashbull Capital Research Logo" class="h-11 w-auto object-contain"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/180x64/ffffff/002D72?text=CASHBULL';">
+                        </div>
+                        <div>
+                            <span class="font-display font-extrabold text-xl text-white block leading-none">CASHBULL</span>
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-crimson-500 block mt-1">Capital Research</span>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-sm">
+                        Cashbull Capital Research is India's trusted financial products & loan distribution marketplace, 
+						empowering retail borrowers and MSMEs with transparent access to MicroFinance.
+                    </p>
+                    <div class="text-xs text-slate-400 space-y-1">
+                        <p><i class="fa-solid fa-location-dot text-emerald-400 mr-2"></i>Manglam Tower, Kanta Chauraha, Opposite SK 99 Store, Jhotwara, Jaipur, Rajasthan – 302012, India.</p>
+                        <p><i class="fa-solid fa-envelope text-emerald-400 mr-2"></i>info@cashbull.in</p>
+                    </div>
+                </div>
+
+                <!-- Loan Products -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-4">Loan Products</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><button onclick="openEligibilityModal('Personal Loan')" class="hover:text-emerald-400 transition">Personal Loan</button></li>
+                        <li><button onclick="openEligibilityModal('Home Loan')" class="hover:text-emerald-400 transition">Home Loan</button></li>
+                        <li><button onclick="openEligibilityModal('Business Loan')" class="hover:text-emerald-400 transition">Business Loan</button></li>
+                        <li><button onclick="openEligibilityModal('Loan Against Property')" class="hover:text-emerald-400 transition">Loan Against Property</button></li>
+                       
+                        <li><button onclick="openEligibilityModal('Gold Loan')" class="hover:text-emerald-400 transition">Gold Loan</button></li>
+                    </ul>
+                </div>
+
+                <!-- Calculators & Tools -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-4">Tools & Resources</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#calculator-section" class="hover:text-emerald-400 transition">Check Loan Status</a></li>
+                        <li><a href="#calculator-section" class="hover:text-emerald-400 transition">Home Loan EMI Calculator</a></li>
+                    </ul>
+                </div>
+
+                <!-- Loans By City -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-4">Loans Across India</h4>
+                   <ul class="space-y-2.5 text-xs">
+                        <li><button onclick="openEligibilityModal('Personal Loan')" class="hover:text-emerald-400 transition"><a href="privacy-policy.html"> Privacy Policy </a></button></li>
+                        <li><button onclick="openEligibilityModal('Personal Loan')" class="hover:text-emerald-400 transition"><a href="terms-conditions.html"> Terms of Use </a></button></li>
+                        <li><button onclick="openEligibilityModal('Home Loan')" class="hover:text-emerald-400 transition"><a href="cancellation-refund.html">   Cancellation & Refund Policy</button></li>
+                        
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Regulatory Disclaimer -->
+            <div class="pt-8 text-[11px] text-slate-500 space-y-3">
+                <p>
+                    <strong>Disclaimer:</strong> CASHBULL CAPITAL provides financial assistance, consultancy and facilitation services as applicable. Loan approval, eligibility, interest rates, documentation and disbursement are subject to the policies and final decision of the respective lending institution. Services are offered in accordance with applicable laws and regulatory requirements.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-2 pt-2 text-slate-400">
+                    <p>© 2026 Cashbull Capital Research. All Rights Reserved.</p>
+                   
+                </div>
+            </div>
+        </div>
+    </footer>

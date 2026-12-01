@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | CASHBULL CAPITAL — Jaipur, Rajasthan</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Crisp Financial Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; }
+  </style>
+   
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#061733',
+                            900: '#002D72',
+                            800: '#0A2540',
+                            700: '#133C7A',
+                            50: '#EEF4FC',
+                        },
+                        emerald: {
+                            500: '#28A745',
+                            600: '#16A34A',
+                            700: '#15803D',
+                            50: '#EAF9EE',
+                        },
+                        crimson: {
+                            500: '#E11D48',
+                            600: '#DC2626',
+                            50: '#FEF2F2',
+                        },
+                        amber: {
+                            500: '#F59E0B',
+                            50: '#FEF3C7',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+	 .hero-art {
+                position: relative;
+                z-index: 1;
+                min-height: 340px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .hero-art img {
+                width: 100%;
+                max-width: 520px;
+                border-radius: 26px;
+                object-fit: cover;
+                box-shadow: 0 25px 60px #153e7025;
+            }
+            .float-card {
+                position: absolute;
+                background: white;
+                padding: 15px 19px;
+                border-radius: 14px;
+                box-shadow: 0 12px 35px #19375b20;
+                font-weight: 800;
+				font-size: 9px;
+    display: block;
+    letter-spacing: 2px;
+    color: #718096;
+    margin-top: -5px;
+            }
+            .float-card small {
+                display: block;
+                color: var(--muted);
+                font-weight: 500;
+            }
+            .fc1 {
+                left: -8px;
+                bottom: 25px;
+            }
+            .fc2 {
+                right: 0;
+                top: 25px;
+            }
+        /* Custom Range Slider Styling */
+        input[type="range"].fintech-slider {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 100%;
+            height: 6px;
+            background: #E2E8F0;
+            border-radius: 999px;
+            outline: none;
+        }
+        input[type="range"].fintech-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #28A745;
+            border: 4px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0, 45, 114, 0.25);
+            cursor: pointer;
+            transition: transform 0.15s ease;
+        }
+        input[type="range"].fintech-slider::-webkit-slider-thumb:hover {
+            transform: scale(1.12);
+        }
+        input[type="range"].fintech-slider::-moz-range-thumb {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #28A745;
+            border: 4px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0, 45, 114, 0.25);
+            cursor: pointer;
+        }
+
+        /* Subtle Bank Ticker Animation */
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: flex;
+            width: max-content;
+            animation: marquee 32s linear infinite;
+        }
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+  <!-- ==================== TOP NAVBAR ==================== -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <!-- Logo -->
+      <a href="index.html" class="flex items-center gap-3">
+        <div class="bg-white p-1.5 rounded-xl border border-slate-200 shadow-sm">
+          <img src="logo.png" alt="Cashbull Capital" class="h-10 w-auto object-contain" />
+        </div>
+        <div>
+          <span class="block text-lg font-extrabold tracking-tight text-[#002D72] leading-none">CASHBULL</span>
+          <span class="block text-[10px] font-bold tracking-widest text-[#E11D48] uppercase mt-0.5">Capital Research</span>
+        </div>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="hidden md:flex items-center gap-7 text-sm font-semibold text-slate-700">
+        <a href="index.html" class="hover:text-[#002D72] transition">Home</a>
+        <a href="index.html#about" class="hover:text-[#002D72] transition">About Us</a>
+		  <div class="relative group py-6">
+                        <a href="#products-section" class="hover:text-emerald-600 transition flex items-center gap-1.5">
+                            Loans <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-hover:rotate-180 transition-transform"></i>
+                        </a>
+                        <!-- Mega Dropdown -->
+                        <div class="absolute left-0 top-full w-72 bg-white rounded-2xl shadow-xl border border-slate-100 p-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-2 group-hover:translate-y-0">
+                            <button onclick="openEligibilityModal('Personal Loan')" class="w-full text-left flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition">
+                                <div class="w-9 h-9 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center"><i class="fa-solid fa-user-check"></i></div>
+                                <div>
+                                     <div class="text-navy-900 font-semibold text-sm"><a href="personalloan.html"> Personal Loan </a></div>
+                                    
+                                </div>
+                            </button>
+                          
+                            <button onclick="openEligibilityModal('Business Loan')" class="w-full text-left flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition">
+                                <div class="w-9 h-9 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center"><i class="fa-solid fa-briefcase"></i></div>
+                                <div>
+                                    <div class="text-navy-900 font-semibold text-sm"><a href="Businessloan.html"> Business Loan </a></div>
+                                   
+                                </div>
+                            </button>
+                         
+                        </div>
+                    </div>
+        <a href="index.html#loan-schemes" class="hover:text-[#002D72] transition">Loan Schemes</a>
+        <a href="index.html#calculator" class="hover:text-[#002D72] transition">EMI Calculator</a>
+        <a href="contact.html" class="text-[#002D72] font-bold border-b-2 border-[#28A745] pb-1">Help & Support</a>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-3">
+        <a href="tel:+919772806777" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-[#002D72]/20 bg-blue-50/70 text-[#002D72] text-sm font-bold hover:bg-blue-100 transition">
+          <span>📞</span> +91-9772806777
+        </a>
+        <a href="https://cashbull.in/login" class="px-5 py-2.5 rounded-xl bg-[#002D72] hover:bg-[#001F52] text-white text-sm font-bold shadow-md transition">
+         Login
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== HERO BANNER ==================== -->
+  <section class="relative bg-gradient-to-br from-[#002D72] via-[#001F52] to-slate-900 text-white py-16 md:py-20 overflow-hidden">
+    <div class="absolute -top-20 -right-20 w-72 h-72 bg-[#28A745]/20 rounded-full blur-3xl"></div>
+    <div class="absolute -bottom-20 -left-20 w-72 h-72 bg-[#E11D48]/20 rounded-full blur-3xl"></div>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-white/15 text-emerald-300 text-xs font-bold uppercase tracking-wider mb-4">
+        <span class="w-2 h-2 rounded-full bg-[#28A745]"></span>
+        We Are Here To Help You Grow
+      </div>
+      <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight mb-4">
+        Contact <span class="text-emerald-400">CASHBULL CAPITAL</span>
+      </h1>
+      <p class="max-w-2xl mx-auto text-slate-300 text-base md:text-lg leading-relaxed">
+        Have questions about Micro Loans, JLG Group Loans, EMI schedules, or doorstep KYC? Visit our Jaipur head office or connect with our team directly.
+      </p>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT CARDS + FORM SECTION ==================== -->
+  <section class="py-16 -mt-10 relative z-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      <!-- Top 3 Quick Contact Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-14">
+        
+        <!-- Card 1: Office Address -->
+        <div class="bg-white rounded-3xl p-7 shadow-lg border border-slate-100 hover:border-[#002D72]/30 transition">
+          <div class="w-12 h-12 rounded-2xl bg-[#002D72]/10 text-[#002D72] flex items-center justify-center text-2xl mb-5">
+            📍
+          </div>
+          <h3 class="text-lg font-extrabold text-slate-900 mb-2">Jaipur Head Office</h3>
+          <p class="text-sm text-slate-600 leading-relaxed mb-4">
+            Manglam Tower, Kanta Chauraha, Opposite SK 99 Store, Jhotwara, Jaipur, Rajasthan – 302012, India.
+          </p>
+          <a href="#map-section" class="inline-flex items-center gap-1.5 text-xs font-bold text-[#002D72] hover:underline">
+            View on Google Maps →
+          </a>
+        </div>
+
+        <!-- Card 2: Phone & WhatsApp -->
+        <div class="bg-white rounded-3xl p-7 shadow-lg border border-slate-100 hover:border-[#28A745]/30 transition">
+          <div class="w-12 h-12 rounded-2xl bg-[#28A745]/10 text-[#28A745] flex items-center justify-center text-2xl mb-5">
+            📞
+          </div>
+          <h3 class="text-lg font-extrabold text-slate-900 mb-2">Call & WhatsApp Support</h3>
+          <p class="text-sm text-slate-600 mb-1">Direct Helpline & Loan Desk:</p>
+          <a href="tel:+919772806777" class="block text-xl font-extrabold text-[#002D72] hover:text-[#28A745] transition mb-3">
+            +91-9772806777
+          </a>
+          <div class="flex flex-wrap items-center gap-2">
+            <a href="tel:+919772806777" class="px-3.5 py-1.5 rounded-lg bg-[#002D72] text-white text-xs font-bold hover:bg-[#001F52] transition">
+              Call Now
+            </a>
+            <a href="https://wa.me/919772806777?text=Hello%20Cashbull%20Capital,%20I%20want%20to%20enquire%20about%20a%20loan." target="_blank" rel="noopener" class="px-3.5 py-1.5 rounded-lg bg-[#28A745] text-white text-xs font-bold hover:bg-emerald-700 transition">
+              WhatsApp Chat
+            </a>
+          </div>
+        </div>
+
+        <!-- Card 3: Email & Working Hours -->
+        <div class="bg-white rounded-3xl p-7 shadow-lg border border-slate-100 hover:border-[#E11D48]/30 transition">
+          <div class="w-12 h-12 rounded-2xl bg-[#E11D48]/10 text-[#E11D48] flex items-center justify-center text-2xl mb-5">
+            ✉️
+          </div>
+          <h3 class="text-lg font-extrabold text-slate-900 mb-2">Email & Office Hours</h3>
+          <p class="text-sm text-slate-600 mb-1">For Loan Queries & Support:</p>
+          <a href="mailto:info@cashbull.in" class="block text-lg font-extrabold text-[#002D72] hover:underline mb-3">
+            info@cashbull.in
+          </a>
+          <p class="text-xs text-slate-500 bg-slate-50 px-3 py-2 rounded-xl border border-slate-200/70">
+            <strong>Mon – Sat:</strong> 9:30 AM – 6:30 PM<br />
+            <strong>Sunday:</strong> Closed
+          </p>
+        </div>
+
+      </div>
+
+      <!-- Main 2-Column Section: Inquiry Form + Google Map -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+        
+        <!-- Left: Callback & Inquiry Form -->
+        <div class="lg:col-span-7 bg-white rounded-3xl p-8 md:p-10 shadow-xl border border-slate-100">
+          <div class="mb-6">
+            <span class="inline-block px-3 py-1 rounded-full bg-emerald-50 text-[#28A745] text-xs font-bold uppercase tracking-wider mb-2">
+              Quick Response Desk
+            </span>
+            <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900">
+              Request a Free Callback
+            </h2>
+            <p class="text-sm text-slate-600 mt-1">
+              Fill in your details below and our Jaipur loan officer will get in touch with you shortly.
+            </p>
+          </div>
+
+          <form id="contactForm" class="space-y-5">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Full Name *</label>
+                <input type="text" id="fullName" required placeholder="Enter your full name"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002D72] focus:ring-2 focus:ring-[#002D72]/20 outline-none text-sm transition" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Mobile Number *</label>
+                <input type="tel" id="mobileNumber" required pattern="[0-9]{10}" maxlength="10" placeholder="10-digit mobile number"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002D72] focus:ring-2 focus:ring-[#002D72]/20 outline-none text-sm transition" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Email Address</label>
+                <input type="email" id="emailAddress" placeholder="you@example.com"
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002D72] focus:ring-2 focus:ring-[#002D72]/20 outline-none text-sm transition" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Select Loan Type *</label>
+                <select id="loanType" required
+                  class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002D72] focus:ring-2 focus:ring-[#002D72]/20 outline-none text-sm bg-white transition">
+                  <option value="">Choose a loan scheme...</option>
+                  <option value="JLG Group Loan (Mahila Samuh)">JLG Group Loan (Mahila Samuh)</option>
+                  <option value="Mahila Udyami Loan">Mahila Udyami Loan</option>
+                  <option value="Shopkeeper & Vyapar Loan">Shopkeeper & Vyapar Loan</option>
+                  <option value="Micro-Enterprise (MSME) Loan">Micro-Enterprise (MSME) Loan</option>
+                  <option value="Dairy & Pashupalan Loan">Dairy & Pashupalan Loan</option>
+                  <option value="Emergency / Gold Loan">Emergency / Gold Loan</option>
+                  <option value="Other Inquiry">Other Inquiry / Support</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">City / Area (e.g., Jhotwara, Jaipur)</label>
+              <input type="text" id="cityArea" placeholder="Enter your area or village name"
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002D72] focus:ring-2 focus:ring-[#002D72]/20 outline-none text-sm transition" />
+            </div>
+
+            <div>
+              <label class="block text-xs font-bold uppercase tracking-wider text-slate-700 mb-1.5">Your Message / Loan Requirement *</label>
+              <textarea id="messageText" rows="4" required placeholder="Tell us your required loan amount or question..."
+                class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:border-[#002D72] focus:ring-2 focus:ring-[#002D72]/20 outline-none text-sm transition"></textarea>
+            </div>
+
+            <button type="submit"
+              class="w-full py-3.5 px-6 rounded-xl bg-[#002D72] hover:bg-[#001F52] text-white font-bold text-sm shadow-lg transition flex items-center justify-center gap-2">
+              <span>Submit Inquiry & Request Callback</span>
+              <span>→</span>
+            </button>
+          </form>
+
+          <!-- Success Confirmation Banner -->
+          <div id="formSuccess" class="hidden mt-6 p-5 rounded-2xl bg-emerald-50 border border-emerald-200 text-emerald-900">
+            <div class="flex items-start gap-3">
+              <span class="text-xl">✅</span>
+              <div>
+                <h4 class="font-bold text-sm">Thank you! Your inquiry has been received.</h4>
+                <p class="text-xs text-emerald-800 mt-1">
+                  Our team at <strong>CASHBULL CAPITAL (Jhotwara, Jaipur)</strong> will call you shortly. For urgent assistance, call <a href="tel:+919772806777" class="underline font-bold">+91-9772806777</a>.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Location Map & Grievance Info -->
+        <div id="map-section" class="lg:col-span-5 space-y-6">
+          
+          <!-- Embedded Map Card -->
+          <div class="bg-white rounded-3xl overflow-hidden shadow-xl border border-slate-100">
+            <div class="p-6 border-b border-slate-100">
+              <h3 class="text-lg font-extrabold text-slate-900">Visit Our Office</h3>
+              <p class="text-xs text-slate-600 mt-1">
+                Manglam Tower, Kanta Chauraha, Opposite SK 99 Store, Jhotwara, Jaipur, Rajasthan – 302012, India.
+              </p>
+            </div>
+            <div class="w-full h-72 bg-slate-200">
+              <iframe
+                title="Cashbull Capital Jhotwara Jaipur Location"
+                src="https://www.google.com/maps?q=Kanta+Chauraha,+Jhotwara,+Jaipur,+Rajasthan+302012&output=embed"
+                class="w-full h-full border-0"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <div class="p-4 bg-slate-50 flex items-center justify-between text-xs">
+              <span class="font-semibold text-slate-600">Landmark: Opp. SK 99 Store, Kanta Chauraha</span>
+              <a href="https://maps.google.com/?q=Manglam+Tower,+Kanta+Chauraha,+Jhotwara,+Jaipur,+Rajasthan+302012" target="_blank" rel="noopener"
+                class="font-bold text-[#002D72] hover:underline">
+                Open Directions ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Customer Grievance & Transparency Box -->
+          <div class="bg-gradient-to-br from-[#002D72] to-slate-900 rounded-3xl p-6 text-white shadow-lg">
+            <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-emerald-300 text-[11px] font-bold uppercase tracking-wider mb-3">
+              Customer Grievance & Support
+            </span>
+            <h4 class="text-lg font-bold mb-2">Transparent & Responsible Lending</h4>
+            <p class="text-xs text-slate-300 leading-relaxed mb-4">
+              At CASHBULL CAPITAL, we value trust, integrity, and professionalism. If you have any feedback, EMI query, or service concern, reach out to our dedicated support desk directly.
+            </p>
+            <div class="space-y-1.5 text-xs text-slate-200 border-t border-white/15 pt-3">
+              <p><strong>Phone:</strong> +91-9772806777</p>
+              <p><strong>Email:</strong> info@cashbull.in</p>
+              <p><strong>Office:</strong> Manglam Tower, Kanta Chauraha, Jhotwara, Jaipur – 302012</p>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MICROFINANCE FOOTER ==================== -->
+   <footer class="bg-navy-950 text-slate-300 pt-16 pb-8 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 pb-12 border-b border-navy-800">
+                
+                <!-- Brand Info with Cashbull Logo -->
+                <div class="col-span-2 lg:col-span-2 space-y-4 pr-4">
+                    <div class="flex items-center gap-3">
+                        <div class="bg-white p-2 rounded-xl shadow-md inline-flex items-center justify-center">
+                            <img src="logo.png" alt="Cashbull Capital Research Logo" class="h-11 w-auto object-contain"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/180x64/ffffff/002D72?text=CASHBULL';">
+                        </div>
+                        <div>
+                            <span class="font-display font-extrabold text-xl text-white block leading-none">CASHBULL</span>
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-crimson-500 block mt-1">Capital Research</span>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-sm">
+                        Cashbull Capital Research is India's trusted financial products & loan distribution marketplace, 
+						empowering retail borrowers and MSMEs with transparent access to MicroFinance.
+                    </p>
+                    <div class="text-xs text-slate-400 space-y-1">
+                        <p><i class="fa-solid fa-location-dot text-emerald-400 mr-2"></i>Manglam Tower, Kanta Chauraha, Opposite SK 99 Store, Jhotwara, Jaipur, Rajasthan – 302012, India.</p>
+                        <p><i class="fa-solid fa-envelope text-emerald-400 mr-2"></i>info@cashbull.in</p>
+                    </div>
+                </div>
+
+                <!-- Loan Products -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-4">Loan Products</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><button onclick="openEligibilityModal('Personal Loan')" class="hover:text-emerald-400 transition">Personal Loan</button></li>
+                        <li><button onclick="openEligibilityModal('Home Loan')" class="hover:text-emerald-400 transition">Home Loan</button></li>
+                        <li><button onclick="openEligibilityModal('Business Loan')" class="hover:text-emerald-400 transition">Business Loan</button></li>
+                        <li><button onclick="openEligibilityModal('Loan Against Property')" class="hover:text-emerald-400 transition">Loan Against Property</button></li>
+                       
+                        <li><button onclick="openEligibilityModal('Gold Loan')" class="hover:text-emerald-400 transition">Gold Loan</button></li>
+                    </ul>
+                </div>
+
+                <!-- Calculators & Tools -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-4">Tools & Resources</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#calculator-section" class="hover:text-emerald-400 transition">Check Loan Status</a></li>
+                        <li><a href="#calculator-section" class="hover:text-emerald-400 transition">Home Loan EMI Calculator</a></li>
+                    </ul>
+                </div>
+
+                <!-- Loans By City -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-4">Loans Across India</h4>
+                  <ul class="space-y-2.5 text-xs">
+                        <li><button onclick="openEligibilityModal('Personal Loan')" class="hover:text-emerald-400 transition"><a href="privacy-policy.html"> Privacy Policy </a></button></li>
+                        <li><button onclick="openEligibilityModal('Personal Loan')" class="hover:text-emerald-400 transition"><a href="terms-conditions.html"> Terms of Use </a></button></li>
+                        <li><button onclick="openEligibilityModal('Home Loan')" class="hover:text-emerald-400 transition"><a href="cancellation-refund.html">   Cancellation & Refund Policy</button></li>
+                        
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Regulatory Disclaimer -->
+            <div class="pt-8 text-[11px] text-slate-500 space-y-3">
+                <p>
+                    <strong>Disclaimer:</strong> CASHBULL CAPITAL provides financial assistance, consultancy and facilitation services as applicable. Loan approval, eligibility, interest rates, documentation and disbursement are subject to the policies and final decision of the respective lending institution. Services are offered in accordance with applicable laws and regulatory requirements.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-2 pt-2 text-slate-400">
+                    <p>© 2026 Cashbull Capital Research. All Rights Reserved.</p>
+                   
+                </div>
+            </div>
+        </div>
+    </footer>

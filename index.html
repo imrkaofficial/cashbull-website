@@ -1,0 +1,1514 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cashbull Capital Research | Compare & Apply for Loans & Credit Cards Across 100+ Banks in India</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome for Crisp Financial Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Plus Jakarta Sans', 'sans-serif'],
+                    },
+                    colors: {
+                        navy: {
+                            950: '#061733',
+                            900: '#002D72',
+                            800: '#0A2540',
+                            700: '#133C7A',
+                            50: '#EEF4FC',
+                        },
+                        emerald: {
+                            500: '#28A745',
+                            600: '#16A34A',
+                            700: '#15803D',
+                            50: '#EAF9EE',
+                        },
+                        crimson: {
+                            500: '#E11D48',
+                            600: '#DC2626',
+                            50: '#FEF2F2',
+                        },
+                        amber: {
+                            500: '#F59E0B',
+                            50: '#FEF3C7',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+	 .hero-art {
+                position: relative;
+                z-index: 1;
+                min-height: 340px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .hero-art img {
+                width: 100%;
+                max-width: 520px;
+                border-radius: 26px;
+                object-fit: cover;
+                box-shadow: 0 25px 60px #153e7025;
+            }
+            .float-card {
+                position: absolute;
+                background: white;
+                padding: 15px 19px;
+                border-radius: 14px;
+                box-shadow: 0 12px 35px #19375b20;
+                font-weight: 800;
+				font-size: 9px;
+    display: block;
+    letter-spacing: 2px;
+    color: #718096;
+    margin-top: -5px;
+            }
+            .float-card small {
+                display: block;
+                color: var(--muted);
+                font-weight: 500;
+            }
+            .fc1 {
+                left: -8px;
+                bottom: 25px;
+            }
+            .fc2 {
+                right: 0;
+                top: 25px;
+            }
+        /* Custom Range Slider Styling */
+        input[type="range"].fintech-slider {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 100%;
+            height: 6px;
+            background: #E2E8F0;
+            border-radius: 999px;
+            outline: none;
+        }
+        input[type="range"].fintech-slider::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #28A745;
+            border: 4px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0, 45, 114, 0.25);
+            cursor: pointer;
+            transition: transform 0.15s ease;
+        }
+        input[type="range"].fintech-slider::-webkit-slider-thumb:hover {
+            transform: scale(1.12);
+        }
+        input[type="range"].fintech-slider::-moz-range-thumb {
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #28A745;
+            border: 4px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0, 45, 114, 0.25);
+            cursor: pointer;
+        }
+
+        /* Subtle Bank Ticker Animation */
+        @keyframes marquee {
+            0% { transform: translateX(0%); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: flex;
+            width: max-content;
+            animation: marquee 32s linear infinite;
+        }
+        .animate-marquee:hover {
+            animation-play-state: paused;
+        }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-emerald-500 selection:text-white">
+
+    <!-- ==================== TOP NOTIFICATION BAR ==================== -->
+    <div class="bg-navy-950 text-slate-200 text-xs py-2 px-4 border-b border-navy-800">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-4">
+                <span class="inline-flex items-center gap-1.5 text-emerald-400 font-medium">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                    Empowering Small Businesses & Micro-Entrepreneurs
+                </span>
+                <span class="hidden sm:inline text-slate-400">|</span>
+                <span class="hidden sm:inline"><i class="fa-solid fa-phone text-emerald-400 mr-1.5"></i>Phone: <strong> +91-9772806777  </strong> (Mon–Sat, 9 AM – 7 PM)</span>
+            </div>
+            <div class="flex items-center gap-4">
+                <button onclick="openTrackModal()" class="hover:text-white transition flex items-center gap-1">
+                    <i class="fa-solid fa-magnifying-glass-location text-emerald-400"></i> Easy Micro-Loans
+                </button>
+                <span class="text-slate-600">|</span>
+                <a href="#dsa-section" class="text-crimson-500 bg-white/95 px-2.5 py-0.5 rounded-full hover:bg-white font-bold transition">
+                    <i class="fa-solid fa-handshake mr-1"></i>Trusted Microfinance & Small Business Partner
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== STICKY HEADER NAVIGATION ==================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 md:h-20">
+                <!-- Cashbull Capital Research Brand Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="bg-white p-1.5 rounded-xl border border-slate-200/80 shadow-xs group-hover:shadow transition flex items-center justify-center">
+                        <img src="logo.png" alt="Cashbull Capital Research Logo" class="h-10 md:h-12 w-auto object-contain"
+                             onerror="this.onerror=null; this.src='https://placehold.co/180x64/ffffff/002D72?text=CASHBULL';">
+                    </div>
+                    <div class="hidden sm:block">
+                        <div class="font-display font-extrabold text-lg md:text-xl tracking-tight text-navy-900 leading-none">
+                            CASHBULL
+                        </div>
+                        <p class="text-[10px] font-bold uppercase tracking-widest text-crimson-600 mt-1">Capital Research</p>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-semibold text-slate-700">
+                    <div class="relative group py-6">
+                        <a href="#products-section" class="hover:text-emerald-600 transition flex items-center gap-1.5">
+                            Loans <i class="fa-solid fa-chevron-down text-[10px] text-slate-400 group-hover:rotate-180 transition-transform"></i>
+                        </a>
+                        <!-- Mega Dropdown -->
+                        <div class="absolute left-0 top-full w-72 bg-white rounded-2xl shadow-xl border border-slate-100 p-3 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 translate-y-2 group-hover:translate-y-0">
+                            <button onclick="openEligibilityModal('Personal Loan')" class="w-full text-left flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition">
+                                <div class="w-9 h-9 rounded-lg bg-emerald-50 text-emerald-600 flex items-center justify-center"><i class="fa-solid fa-user-check"></i></div>
+                                <div>
+                                    <div class="text-navy-900 font-semibold text-sm"><a href="personalloan.html"> Personal Loan </a></div>
+                                    
+                                </div>
+                            </button>
+                            
+                            <button onclick="openEligibilityModal('Business Loan')" class="w-full text-left flex items-center gap-3 p-2.5 rounded-xl hover:bg-slate-50 transition">
+                                <div class="w-9 h-9 rounded-lg bg-amber-50 text-amber-600 flex items-center justify-center"><i class="fa-solid fa-briefcase"></i></div>
+                                <div>
+                                    <div class="text-navy-900 font-semibold text-sm"><a href="Businessloan.html"> Business Loan </a></div>
+                                   
+                                </div>
+                            </button>
+                           
+                        </div>
+                    </div>
+                    <a href="#products-section" onclick="filterProducts('cards')" class="hover:text-emerald-600 transition">Loan Schemes</a>
+                    <a href="#calculator-section" class="hover:text-emerald-600 transition">EMI Calculator <span class="px-1.5 py-0.5 text-[10px] font-bold bg-crimson-50 text-crimson-600 border border-crimson-200 rounded-full">FREE</span></a>
+                    <a href="#howitswork" class="hover:text-emerald-600 transition flex items-center gap-1.5">
+                        How It Works 
+                    </a>
+                    <a href="#about" class="hover:text-emerald-600 transition">About Cashbull </a>
+                </nav>
+
+                <!-- Action Buttons -->
+                <div class="hidden md:flex items-center gap-3">
+                    <button onclick="openTrackModal()" class="px-3.5 py-2.5 rounded-xl text-sm font-semibold text-navy-900 bg-navy-50 hover:bg-slate-200/70 border border-slate-200 transition flex items-center gap-1.5">
+                        <i class="fa-solid fa-location-crosshairs text-crimson-600"></i>
+                   Help & Support
+				   </button>
+                    <button class="px-5 py-2.5 rounded-xl text-sm font-semibold text-white bg-navy-900 hover:bg-navy-800 shadow-sm hover:shadow transition">
+                      <a href="https://cashbull.in/login">   Software Login</a>
+                    </button>
+                </div>
+
+                <!-- Mobile Hamburger Button -->
+                <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-xl text-navy-900 hover:bg-slate-100 transition" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Drawer -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-3 shadow-lg">
+            <a href="#products-section" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-xl font-semibold text-slate-700 hover:bg-slate-50">All Loans & Credit Cards</a>
+            <a href="#calculator-section" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-xl font-semibold text-slate-700 hover:bg-slate-50">EMI Calculator</a>
+            <a href="#cibil-section" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-xl font-semibold text-slate-700 hover:bg-slate-50 flex items-center justify-between">
+                <span>Free CIBIL Score</span>
+                <span class="px-2 py-0.5 text-xs bg-emerald-100 text-emerald-700 rounded-full font-bold">FREE</span>
+            </a>
+            <a href="#dsa-section" onclick="toggleMobileMenu()" class="block py-2.5 px-3 rounded-xl font-semibold text-slate-700 hover:bg-slate-50">Become a DSA Partner</a>
+            <div class="grid grid-cols-2 gap-3 pt-2">
+                <button onclick="toggleMobileMenu(); openCibilModal();" class="py-3 px-4 rounded-xl text-sm font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200 text-center">
+                    Free CIBIL Check
+                </button>
+                <button onclick="toggleMobileMenu(); openEligibilityModal('Personal Loan');" class="py-3 px-4 rounded-xl text-sm font-semibold text-white bg-navy-900 text-center">
+                    Check Eligibility
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="relative bg-gradient-to-br from-navy-950 via-navy-900 to-navy-800 text-white overflow-hidden">
+        <!-- Decorative Background Elements -->
+        <div class="absolute inset-0 opacity-15 pointer-events-none">
+            <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-emerald-500 blur-3xl"></div>
+            <div class="absolute bottom-0 left-10 w-80 h-80 rounded-full bg-crimson-600 blur-3xl"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 md:py-20 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                
+                <!-- Left Column: Value Proposition & Quick Selector -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-emerald-300 text-xs sm:text-sm font-medium">
+                        <i class="fa-solid fa-chart-line text-emerald-400"></i>
+                        <span>Your goals. Our financial solutions.</span>
+                    </div>
+
+                    <h1 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl leading-tight tracking-tight">
+                        Make your dreams <span class="text-emerald-400">happen with </span> Cashbull
+                    </h1>
+
+                    <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed">
+                       Explore flexible loan solutions designed around your needs. Compare options, check your eligibility and take your next step with confidence.
+                    </p>
+
+                    <!-- Quick Product Pill Tabs (All 8 Products) -->
+                    <div class="pt-1">
+                        <p class="text-xs uppercase tracking-wider text-slate-400 font-semibold mb-3">Select what you're looking for today:</p>
+                        <div class="flex flex-wrap gap-2" id="hero-product-tabs">
+                            <button onclick="selectHeroProduct('Personal Loan', '10.49% p.a.', '₹40 Lakhs')" class="hero-tab active px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-emerald-500 text-white shadow-lg shadow-emerald-500/25 transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-user-check"></i> Personal Loan
+                            </button>
+                            <button onclick="selectHeroProduct('Home Loan', '8.35% p.a.', '₹10 Crore')" class="hero-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/20 text-white border border-white/15 transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-house-chimney"></i> Home Loan
+                            </button>
+                            <button onclick="selectHeroProduct('Business Loan', '11.25% p.a.', '₹75 Lakhs')" class="hero-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/20 text-white border border-white/15 transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-briefcase"></i> Business Loan
+                            </button>
+                            <button onclick="selectHeroProduct('Loan Against Property', '9.15% p.a.', '₹15 Crore')" class="hero-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/20 text-white border border-white/15 transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-building-columns"></i> Loan Against Property
+                            </button>
+                           
+                            <button onclick="selectHeroProduct('Car Loan', '8.75% p.a.', '₹1 Crore')" class="hero-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/20 text-white border border-white/15 transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-car"></i> Car Loan
+                            </button>
+                            <button onclick="selectHeroProduct('Education Loan', '9.50% p.a.', '₹1.5 Crore')" class="hero-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/20 text-white border border-white/15 transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-graduation-cap"></i> Education Loan
+                            </button>
+                            <button onclick="selectHeroProduct('Gold Loan', '8.80% p.a.', '₹50 Lakhs')" class="hero-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white/10 hover:bg-white/20 text-white border border-white/15 transition flex items-center gap-1.5">
+                                <i class="fa-solid fa-coins"></i> Gold Loan
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Primary Hero Action CTAs -->
+                    <div class="flex flex-wrap items-center gap-3 pt-1">
+                        <button onclick="openEligibilityModal(currentHeroProduct)" class="px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-display font-bold text-sm shadow-lg shadow-emerald-500/25 transition flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check"></i> Check Eligibility Now
+                        </button>
+                        <button onclick="openCibilModal()" class="px-6 py-3 rounded-xl bg-white/10 hover:bg-white/20 text-white border border-white/20 font-display font-bold text-sm transition flex items-center gap-2">
+                            <i class="fa-solid fa-gauge-high text-emerald-400"></i> Check CIBIL Score
+                        </button>
+                    </div>
+
+                   
+                </div>
+
+                <!-- Right Column: Instant Eligibility Lead Capture Card -->
+                <div class="lg:col-span-5">
+                   <div class="hero-art">
+                            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Financial planning at a desk">
+                            <div class="float-card fc1">
+                                <span class="text-primary fs-4">₹</span> Smarter choices<small>Plan your finances better</small>
+                            </div>
+                            <div class="float-card fc2">
+                                <i class="fa-solid fa-shield-halved text-success me-2"></i>Trusted guidance<small>Support at every step</small>
+                            </div>
+                        </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- ==================== FINANCIAL PRODUCTS GRID ==================== -->
+    <section id="products-section" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">One-Stop Financial Hub</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-navy-900 mt-1">
+                    Financial Products Tailored For You
+                </h2>
+                <p class="text-slate-500 mt-2 max-w-2xl text-sm sm:text-base">
+                    Compare interest rates, processing fees, and eligibility across India's top banks before you apply.
+                </p>
+            </div>
+
+            <!-- Category Filter Pills -->
+            <div class="flex flex-wrap gap-2 bg-slate-200/70 p-1.5 rounded-xl self-start">
+                <button onclick="filterProducts('all')" id="filter-all" class="product-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-navy-900 shadow-sm transition">
+                    All Products (8)
+                </button>
+                <button onclick="filterProducts('loans')" id="filter-loans" class="product-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-navy-900 transition">
+                    Retail & Business Loans
+                </button>
+                <button onclick="filterProducts('cards')" id="filter-cards" class="product-filter-btn px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-navy-900 transition">
+                     Secured Loans
+                </button>
+            </div>
+        </div>
+
+        <!-- 8 Interactive Product Cards -->
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6" id="products-grid">
+            
+            <!-- 1. Personal Loan -->
+            <div data-category="loans" class="product-card bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-xl group-hover:bg-emerald-500 group-hover:text-white transition">
+                            <i class="fa-solid fa-user-check"></i>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                            Instant Disbursal
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900">Personal Loan</h3>
+                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                        Quick collateral-free funds for medical emergencies, wedding, travel, or debt consolidation.
+                    </p>
+                  
+                </div>
+                <button onclick="openEligibilityModal('Personal Loan')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-navy-50 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    Apply Now <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- 2. Home Loan -->
+            <div data-category="loans" class="product-card bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center text-xl group-hover:bg-blue-600 group-hover:text-white transition">
+                            <i class="fa-solid fa-house-chimney"></i>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-blue-50 text-blue-700 border border-blue-200">
+                            Lowest ROI
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900">Home Loan</h3>
+                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                        Buy your dream home, construct a house, or transfer existing home loan at lower interest rates.
+                    </p>
+             
+                </div>
+                <button onclick="openEligibilityModal('Home Loan')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-navy-50 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    Apply Now <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- 3. Business Loan -->
+            <div data-category="loans" class="product-card bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-50 text-amber-600 flex items-center justify-center text-xl group-hover:bg-amber-500 group-hover:text-white transition">
+                            <i class="fa-solid fa-briefcase"></i>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-amber-50 text-amber-700 border border-amber-200">
+                            MSME Special
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900">Business Loan</h3>
+                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                        Working capital, machinery purchase, or expansion loans for SMEs & self-employed entrepreneurs.
+                    </p>
+                   
+                </div>
+                <button onclick="openEligibilityModal('Business Loan')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-navy-50 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    Apply Now <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- 4. Loan Against Property -->
+            <div data-category="cards" class="product-card bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-purple-50 text-purple-600 flex items-center justify-center text-xl group-hover:bg-purple-600 group-hover:text-white transition">
+                            <i class="fa-solid fa-building-columns"></i>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-purple-50 text-purple-700 border border-purple-200">
+                            High Value
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900">Loan Against Property</h3>
+                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                        Unlock the market value of your residential or commercial property with flexible 15-year tenure.
+                    </p>
+                  
+                </div>
+                <button onclick="openEligibilityModal('Loan Against Property')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-navy-50 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    Apply Now <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+        
+
+            <!-- 6. Education Loan -->
+            <div data-category="loans" class="product-card bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-cyan-50 text-cyan-600 flex items-center justify-center text-xl group-hover:bg-cyan-600 group-hover:text-white transition">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-cyan-50 text-cyan-700 border border-cyan-200">
+                            India & Abroad
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900">Education Loan</h3>
+                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                        100% tuition & living expense financing for premier universities in India, US, UK, Canada & Europe.
+                    </p>
+                    
+                </div>
+                <button onclick="openEligibilityModal('Education Loan')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-navy-50 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    Apply Now <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- 7. Car / Auto Loan -->
+            <div data-category="loans" class="product-card bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-50 text-indigo-600 flex items-center justify-center text-xl group-hover:bg-indigo-600 group-hover:text-white transition">
+                            <i class="fa-solid fa-car"></i>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-indigo-50 text-indigo-700 border border-indigo-200">
+                            Up to 100% On-Road
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900">Car / Auto Loan</h3>
+                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                        Drive home your new or pre-owned car with zero down-payment options and 7-year repayment.
+                    </p>
+                  
+                </div>
+                <button onclick="openEligibilityModal('Car Loan')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-navy-50 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    Apply Now <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+            <!-- 8. Gold Loan -->
+            <div data-category="cards" class="product-card bg-white rounded-2xl p-6 border border-slate-200/80 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                    <div class="flex items-start justify-between mb-4">
+                        <div class="w-12 h-12 rounded-2xl bg-yellow-50 text-yellow-600 flex items-center justify-center text-xl group-hover:bg-yellow-500 group-hover:text-white transition">
+                            <i class="fa-solid fa-coins"></i>
+                        </div>
+                        <span class="px-2.5 py-1 rounded-full text-[11px] font-bold bg-yellow-50 text-yellow-700 border border-yellow-200">
+                            30-Min Disbursal
+                        </span>
+                    </div>
+                    <h3 class="font-display font-bold text-lg text-navy-900">Gold Loan</h3>
+                    <p class="text-xs text-slate-500 mt-1.5 leading-relaxed">
+                        Highest per-gram gold rate with bank-grade vault security and zero income proof required.
+                    </p>
+                  
+                </div>
+                <button onclick="openEligibilityModal('Gold Loan')" class="mt-6 w-full py-2.5 px-4 rounded-xl bg-navy-50 hover:bg-navy-900 text-navy-900 hover:text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                    Apply Now <i class="fa-solid fa-arrow-right text-xs"></i>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==================== HOW IT WORKS (3 SIMPLE STEPS) ==================== -->
+    <section  id="howitswork" class="py-14 bg-navy-50/70 border-t border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-wider text-crimson-600">Fast & Transparent Process</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-navy-900 mt-1">
+                    Get Your Loan Approved in 3 Simple Steps
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 relative">
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-xs relative">
+                    <div class="w-10 h-10 rounded-full bg-navy-900 text-white font-display font-extrabold flex items-center justify-center text-sm mb-4">01</div>
+                    <h3 class="font-display font-bold text-lg text-navy-900">Share Basic Requirements</h3>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-2 leading-relaxed">
+                        Select your desired loan category, enter your city, income, and loan amount in under 30 seconds without affecting your CIBIL score.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-xs relative">
+                    <div class="w-10 h-10 rounded-full bg-emerald-500 text-white font-display font-extrabold flex items-center justify-center text-sm mb-4">02</div>
+                    <h3 class="font-display font-bold text-lg text-navy-900">Verification and Approval</h3>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-2 leading-relaxed">
+                        Our team verifies your documents and checks your eligibility. Once verified, your loan application is approved quickly.
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 sm:p-8 border border-slate-200/80 shadow-xs relative">
+                    <div class="w-10 h-10 rounded-full bg-crimson-600 text-white font-display font-extrabold flex items-center justify-center text-sm mb-4">03</div>
+                    <h3 class="font-display font-bold text-lg text-navy-900">Digital KYC & Fast Disbursal</h3>
+                    <p class="text-xs sm:text-sm text-slate-500 mt-2 leading-relaxed">
+                        Complete paperless KYC online with support from your dedicated Cashbull relationship manager and receive funds directly in your bank account.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE LOAN EMI CALCULATOR ==================== -->
+    <section id="calculator-section" class="py-16 md:py-24 bg-white border-y border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Smart Financial Planning</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-navy-900 mt-1">
+                    Interactive Loan EMI Calculator
+                </h2>
+                <p class="text-slate-500 mt-2 text-sm sm:text-base">
+                    Plan your monthly budget accurately. Adjust loan amount, interest rate, and tenure to see real-time EMI breakdowns.
+                </p>
+            </div>
+
+            <!-- Preset Loan Type Switcher -->
+            <div class="flex flex-wrap justify-center gap-2.5 mb-8">
+                <button onclick="setCalcPreset(500000, 10.75, 5, 'Personal Loan')" class="calc-preset-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-navy-900 text-white transition">
+                    Personal Loan Preset
+                </button>
+                <button onclick="setCalcPreset(5000000, 8.5, 20, 'Home Loan')" class="calc-preset-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                    Home Loan Preset (₹50L)
+                </button>
+                <button onclick="setCalcPreset(1500000, 12.0, 4, 'Business Loan')" class="calc-preset-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                    Business Loan Preset (₹15L)
+                </button>
+                <button onclick="setCalcPreset(1000000, 9.0, 5, 'Car Loan')" class="calc-preset-btn px-4 py-2 rounded-full text-xs sm:text-sm font-semibold bg-slate-100 text-slate-700 hover:bg-slate-200 transition">
+                    Car Loan Preset (₹10L)
+                </button>
+            </div>
+
+            <div class="bg-slate-50 rounded-3xl p-6 sm:p-10 border border-slate-200/90 shadow-sm">
+                <div class="grid lg:grid-cols-12 gap-10 items-center">
+                    
+                    <!-- Sliders Left Panel -->
+                    <div class="lg:col-span-7 space-y-8">
+                        <!-- Loan Amount Slider -->
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <label for="emi-amount" class="font-semibold text-navy-900 text-sm sm:text-base">Loan Amount</label>
+                                <div class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 font-display font-bold text-emerald-600 text-base sm:text-lg shadow-xs">
+                                    ₹ <span id="emi-amount-display">5,00,000</span>
+                                </div>
+                            </div>
+                            <input type="range" id="emi-amount" class="fintech-slider" min="50000" max="50000000" step="25000" value="500000" oninput="calculateEMI()">
+                            <div class="flex justify-between text-xs text-slate-400 mt-2 font-medium">
+                                <span>₹50K</span>
+                                <span>₹1 Cr</span>
+                                <span>₹2.5 Cr</span>
+                                <span>₹5 Cr</span>
+                            </div>
+                        </div>
+
+                        <!-- Interest Rate Slider -->
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <label for="emi-rate" class="font-semibold text-navy-900 text-sm sm:text-base">Interest Rate (% p.a.)</label>
+                                <div class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 font-display font-bold text-navy-900 text-base sm:text-lg shadow-xs">
+                                    <span id="emi-rate-display">10.75</span> %
+                                </div>
+                            </div>
+                            <input type="range" id="emi-rate" class="fintech-slider" min="7" max="24" step="0.05" value="10.75" oninput="calculateEMI()">
+                            <div class="flex justify-between text-xs text-slate-400 mt-2 font-medium">
+                                <span>7%</span>
+                                <span>12%</span>
+                                <span>18%</span>
+                                <span>24%</span>
+                            </div>
+                        </div>
+
+                        <!-- Tenure Slider -->
+                        <div>
+                            <div class="flex items-center justify-between mb-3">
+                                <label for="emi-tenure" class="font-semibold text-navy-900 text-sm sm:text-base">Loan Tenure (Years)</label>
+                                <div class="px-3.5 py-1.5 rounded-xl bg-white border border-slate-200 font-display font-bold text-navy-900 text-base sm:text-lg shadow-xs">
+                                    <span id="emi-tenure-display">5</span> Years
+                                </div>
+                            </div>
+                            <input type="range" id="emi-tenure" class="fintech-slider" min="1" max="30" step="1" value="5" oninput="calculateEMI()">
+                            <div class="flex justify-between text-xs text-slate-400 mt-2 font-medium">
+                                <span>1 Yr</span>
+                                <span>10 Yrs</span>
+                                <span>20 Yrs</span>
+                                <span>30 Yrs</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Results & Donut Chart Right Panel -->
+                    <div class="lg:col-span-5 bg-white rounded-2xl p-6 sm:p-8 border border-slate-200 shadow-md">
+                        <div class="text-center pb-6 border-b border-slate-100">
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Your Monthly EMI</span>
+                            <div class="font-display font-extrabold text-3xl sm:text-4xl text-navy-900 mt-1">
+                                ₹<span id="emi-monthly-result">10,809</span>
+                            </div>
+                        </div>
+
+                        <!-- Visual SVG Donut Chart -->
+                        <div class="flex items-center justify-center my-6 relative">
+                            <svg class="w-44 h-44 -rotate-90" viewBox="0 0 100 100">
+                                <!-- Background Circle (Total Interest - Crimson Accent) -->
+                                <circle cx="50" cy="50" r="40" fill="transparent" stroke="#E11D48" stroke-width="14"></circle>
+                                <!-- Foreground Circle (Principal Amount - Emerald Green) -->
+                                <circle id="emi-donut-principal" cx="50" cy="50" r="40" fill="transparent" stroke="#28A745" stroke-width="14"
+                                    stroke-dasharray="251.2" stroke-dashoffset="60" stroke-linecap="round" class="transition-all duration-300"></circle>
+                            </svg>
+                            <div class="absolute inset-0 flex flex-col items-center justify-center text-center">
+                                <span class="text-[11px] font-semibold text-slate-400">Principal</span>
+                                <span id="emi-principal-pct" class="font-display font-bold text-base text-navy-900">77%</span>
+                            </div>
+                        </div>
+
+                        <!-- Breakdown Stats -->
+                        <div class="space-y-3 text-sm">
+                            <div class="flex items-center justify-between">
+                                <span class="flex items-center gap-2 text-slate-600">
+                                    <span class="w-3 h-3 rounded-full bg-emerald-500"></span> Principal Amount
+                                </span>
+                                <span class="font-bold text-navy-900">₹<span id="emi-principal-result">5,00,000</span></span>
+                            </div>
+                            <div class="flex items-center justify-between">
+                                <span class="flex items-center gap-2 text-slate-600">
+                                    <span class="w-3 h-3 rounded-full bg-crimson-500"></span> Total Interest Payable
+                                </span>
+                                <span class="font-bold text-navy-900">₹<span id="emi-interest-result">1,48,540</span></span>
+                            </div>
+                            <div class="flex items-center justify-between pt-3 border-t border-slate-100 text-base">
+                                <span class="font-semibold text-navy-900">Total Amount Payable</span>
+                                <span class="font-display font-extrabold text-emerald-600">₹<span id="emi-total-result">6,48,540</span></span>
+                            </div>
+                        </div>
+
+                        <button onclick="applyFromCalculator()" class="mt-6 w-full py-3.5 px-6 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-display font-bold text-sm shadow-md transition flex items-center justify-center gap-2">
+                            <span>Apply for this Loan</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FREE CIBIL SCORE BANNER ===============s
+    <section id="cibil-section" class="py-16 md:py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-gradient-to-r from-navy-900 via-navy-800 to-emerald-900 rounded-3xl p-8 sm:p-12 text-white relative overflow-hidden shadow-xl">
+            <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
+                <div class="lg:col-span-7 space-y-5">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/30 text-emerald-300 text-xs font-bold">
+                        <i class="fa-solid fa-bolt"></i> OFFICIAL CREDIT BUREAU REPORT • ₹0 COST
+                    </div>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl leading-tight">
+                        Know Your CIBIL Score in 60 Seconds — Unlock Pre-Approved Offers
+                    </h2>
+                    <p class="text-slate-300 text-sm sm:text-base max-w-xl">
+                        A score of <strong>750+</strong> gets you up to 1.5% lower interest rates and faster approvals. Check your monthly credit health report with zero impact on your credit score.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <button onclick="openCibilModal()" class="px-6 py-3.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-white font-display font-bold text-sm sm:text-base shadow-lg shadow-emerald-500/25 transition flex items-center gap-2">
+                            <i class="fa-solid fa-gauge-high"></i> Check Free CIBIL Score Now
+                        </button>
+                        <div class="flex items-center gap-2 text-xs text-slate-300">
+                            <i class="fa-solid fa-circle-check text-emerald-400"></i> No Credit Score Impact (Soft Inquiry)
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Visual Credit Score Gauge Card 
+                <div class="lg:col-span-5 flex justify-center">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-6 w-full max-w-sm text-center">
+                        <div class="text-xs font-semibold uppercase tracking-wider text-emerald-300 mb-2">Sample Credit Health</div>
+                        <!-- Semi-Circular Gauge SVG 
+                        <svg viewBox="0 0 200 115" class="w-52 mx-auto">
+                            <!-- Track 
+                            <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="rgba(255,255,255,0.15)" stroke-width="16" stroke-linecap="round"/>
+                            <!-- Colored Segments 
+                            <path d="M 20 100 A 80 80 0 0 1 168 58" fill="none" stroke="#00A86B" stroke-width="16" stroke-linecap="round"/>
+                            <text x="100" y="82" text-anchor="middle" fill="#ffffff" font-family="Plus Jakarta Sans, sans-serif" font-weight="800" font-size="32">785</text>
+                            <text x="100" y="102" text-anchor="middle" fill="#6EE7B7" font-family="Inter, sans-serif" font-weight="700" font-size="11">EXCELLENT SCORE</text>
+                        </svg>
+                        <div class="grid grid-cols-3 gap-2 mt-4 pt-4 border-t border-white/10 text-xs">
+                            <div>
+                                <div class="text-slate-400">On-Time EMI</div>
+                                <div class="font-bold text-white">100%</div>
+                            </div>
+                            <div>
+                                <div class="text-slate-400">Credit Usage</div>
+                                <div class="font-bold text-emerald-300">18% (Low)</div>
+                            </div>
+                            <div>
+                                <div class="text-slate-400">Eligible Offer</div>
+                                <div class="font-bold text-white">Pre-Approved</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US & TESTIMONIALS ==================== -->
+    <section class="py-16 bg-slate-100/70 border-t border-slate-200/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">The Cashbull Advantage</span>
+                <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-navy-900 mt-1">
+                    Why  Indians Trust Cashbull Capital Research
+                </h2>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+                    <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-scale-balanced"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-base text-navy-900">Unbiased Comparison</h3>
+                    <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                        Compare real-time interest rates, processing fees, and prepayment terms across 100+ banks side-by-side.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+                    <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-file-shield"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-base text-navy-900">100% Digital & Paperless</h3>
+                    <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                        Video KYC, instant e-mandate, and digital document upload from the comfort of your home.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+                    <div class="w-11 h-11 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-base text-navy-900">Dedicated Relationship Manager</h3>
+                    <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                        From application to bank disbursement, a certified loan specialist guides you at every step.
+                    </p>
+                </div>
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+                    <div class="w-11 h-11 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center text-lg mb-4">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <h3 class="font-display font-bold text-base text-navy-900"> Data Privacy</h3>
+                    <p class="text-xs text-slate-500 mt-2 leading-relaxed">
+                        256-bit bank-grade encryption ensures your PAN, Aadhaar, and financial records remain strictly private.
+                    </p>
+                </div>
+            </div>
+            </div>
+            </section>
+
+            <!-- Customer Testimonials 
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+                    <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-slate-600 italic leading-relaxed">
+                        "Transferred my existing Home Loan to SBI through Cashbull Capital Research and reduced my ROI from 9.40% to 8.40%. Seamless paperwork and doorstep document pickup in Pune."
+                    </p>
+                    <div class="flex items-center gap-3 mt-4 pt-4 border-t border-slate-100">
+                        <div class="w-9 h-9 rounded-full bg-emerald-600 text-white font-bold text-xs flex items-center justify-center">PK</div>
+                        <div>
+                            <div class="font-bold text-sm text-navy-900">Priya Kulkarni</div>
+                            <div class="text-xs text-slate-400">Architect • Pune</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+                    <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-slate-600 italic leading-relaxed">
+                        "As a textile trader in Surat, getting an unsecured ₹35 Lakh Business Loan was effortless. Cashbull matched me with IDFC First Bank in just 2 days."
+                    </p>
+                    <div class="flex items-center gap-3 mt-4 pt-4 border-t border-slate-100">
+                        <div class="w-9 h-9 rounded-full bg-crimson-600 text-white font-bold text-xs flex items-center justify-center">AP</div>
+                        <div>
+                            <div class="font-bold text-sm text-navy-900">Amitabh Patel</div>
+                            <div class="text-xs text-slate-400">Business Owner • Surat</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BECOME A DSA PARTNER SECTION ==================== 
+    <section id="dsa-section" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-lg overflow-hidden">
+            <div class="grid lg:grid-cols-12">
+                <div class="lg:col-span-7 p-8 sm:p-12 flex flex-col justify-center">
+                    <span class="inline-block w-fit px-3 py-1 rounded-full bg-crimson-50 text-crimson-600 border border-crimson-200 font-bold text-xs mb-4">
+                        <i class="fa-solid fa-handshake mr-1"></i> CASHBULL PARTNER PROGRAM
+                    </span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-navy-900 leading-tight">
+                        Earn ₹50,000+ Monthly — Become a Certified Cashbull DSA Partner
+                    </h2>
+                    <p class="text-slate-500 mt-3 text-sm sm:text-base leading-relaxed">
+                        Are you a Chartered Accountant, Insurance Agent, Real Estate Broker, or Financial Advisor? Partner with Cashbull Capital Research's pan-India loan distribution network with zero investment.
+                    </p>
+                    <div class="flex items-center gap-3 mt-4 pt-4 border-t border-slate-100">
+                        <div class="w-9 h-9 rounded-full bg-navy-900 text-white font-bold text-xs flex items-center justify-center">RS</div>
+                        <div>
+                            <div class="font-bold text-sm text-navy-900">Rohit Sharma</div>
+                            <div class="text-xs text-slate-400">IT Manager • Bengaluru</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+                    <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-slate-600 italic leading-relaxed">
+                        "Transferred my existing Home Loan to SBI through RupeeKart and reduced my ROI from 9.40% to 8.40%. Seamless paperwork and doorstep document pickup in Pune."
+                    </p>
+                    <div class="flex items-center gap-3 mt-4 pt-4 border-t border-slate-100">
+                        <div class="w-9 h-9 rounded-full bg-emerald-600 text-white font-bold text-xs flex items-center justify-center">PK</div>
+                        <div>
+                            <div class="font-bold text-sm text-navy-900">Priya Kulkarni</div>
+                            <div class="text-xs text-slate-400">Architect • Pune</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl border border-slate-200/80 shadow-xs">
+                    <div class="flex items-center gap-1 text-amber-400 text-xs mb-3">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-sm text-slate-600 italic leading-relaxed">
+                        "As a textile trader in Surat, getting an unsecured ₹35 Lakh Business Loan was effortless. RupeeKart matched me with IDFC First Bank in just 2 days."
+                    </p>
+                    <div class="flex items-center gap-3 mt-4 pt-4 border-t border-slate-100">
+                        <div class="w-9 h-9 rounded-full bg-blue-700 text-white font-bold text-xs flex items-center justify-center">AP</div>
+                        <div>
+                            <div class="font-bold text-sm text-navy-900">Amitabh Patel</div>
+                            <div class="text-xs text-slate-400">Business Owner • Surat</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== BECOME A DSA PARTNER SECTION ==================== 
+    <section id="dsa-section" class="py-16 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-white rounded-3xl border border-slate-200 shadow-lg overflow-hidden">
+            <div class="grid lg:grid-cols-12">
+                <div class="lg:col-span-7 p-8 sm:p-12 flex flex-col justify-center">
+                    <span class="inline-block w-fit px-3 py-1 rounded-full bg-amber-100 text-amber-800 font-bold text-xs mb-4">
+                        <i class="fa-solid fa-handshake mr-1"></i> RUPEEKART PARTNER PROGRAM
+                    </span>
+                    <h2 class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl text-navy-900 leading-tight">
+                        Earn ₹50,000+ Monthly — Become a Certified Loan DSA Partner
+                    </h2>
+                    <p class="text-slate-500 mt-3 text-sm sm:text-base leading-relaxed">
+                        Are you a Chartered Accountant, Insurance Agent, Real Estate Broker, or Financial Advisor? Partner with India's largest loan distribution network with zero investment.
+                    </p>
+
+                    <div class="grid sm:grid-cols-3 gap-4 my-6">
+                        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+                            <div class="font-display font-bold text-navy-900 text-sm">₹0 Investment</div>
+                            <div class="text-xs text-slate-500 mt-0.5">Free digital onboarding</div>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+                            <div class="font-display font-bold text-emerald-600 text-sm">Instant Payouts</div>
+                            <div class="text-xs text-slate-500 mt-0.5">Highest industry commissions</div>
+                        </div>
+                        <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-100">
+                            <div class="font-display font-bold text-navy-900 text-sm">100+ Lenders</div>
+                            <div class="text-xs text-slate-500 mt-0.5">Single CRM dashboard</div>
+                        </div>
+                    </div>
+
+                    <div>
+                        <button onclick="openDsaModal()" class="px-7 py-3.5 rounded-xl bg-navy-900 hover:bg-navy-800 text-white font-display font-bold text-sm sm:text-base shadow-md transition inline-flex items-center gap-2">
+                            <span>Register as Cashbull DSA Partner</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-5 bg-navy-900 text-white p-8 sm:p-12 flex flex-col justify-between">
+                    <div>
+                        <h3 class="font-display font-bold text-xl text-emerald-400 mb-4">Partner Commission Potential</h3>
+                        <ul class="space-y-4 text-sm">
+                            <li class="flex items-center justify-between pb-3 border-b border-white/10">
+                                <span class="text-slate-300">Personal & Business Loans</span>
+                                <span class="font-bold text-white">Up to 2.50% Payout</span>
+                            </li>
+                            <li class="flex items-center justify-between pb-3 border-b border-white/10">
+                                <span class="text-slate-300">Home Loan & LAP</span>
+                                <span class="font-bold text-white">Up to 0.75% Payout</span>
+                            </li>
+                            <li class="flex items-center justify-between pb-3 border-b border-white/10">
+                                <span class="text-slate-300">Credit Card Sourcing</span>
+                                <span class="font-bold text-white">₹1,500 – ₹3,500 / Card</span>
+                            </li>
+                            <li class="flex items-center justify-between">
+                                <span class="text-slate-300">Active DSA Network</span>
+                                <span class="font-bold text-emerald-400">25,000+ Partners Pan-India</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="mt-8 p-4 rounded-xl bg-white/10 text-xs text-slate-300">
+                        <i class="fa-solid fa-circle-info text-emerald-400 mr-1.5"></i>
+                        Dedicated relationship manager & real-time lead tracking mobile app included for every partner.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- ==================== ABOUT US SECTION ==================== -->
+<!-- ==================== ABOUT US SECTION ==================== -->
+<section id="about" class="py-16 md:py-20 bg-white border-t border-slate-100">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <!-- Left Column: Brand Card & Highlights -->
+      <div class="lg:col-span-5">
+        <div class="relative bg-gradient-to-br from-[#002D72] via-[#001F52] to-slate-900 rounded-3xl p-8 text-white shadow-xl overflow-hidden">
+          <!-- Decorative Accent Glows -->
+          <div class="absolute -top-12 -right-12 w-40 h-40 bg-[#28A745]/20 rounded-full blur-2xl"></div>
+          <div class="absolute -bottom-12 -left-12 w-40 h-40 bg-[#E11D48]/20 rounded-full blur-2xl"></div>
+
+          <!-- Brand Logo & Established Badge -->
+          <div class="relative z-10 flex items-center gap-4 mb-6">
+            <div class="bg-white p-2.5 rounded-2xl shadow-md">
+              <img src="logo.png" alt="Cashbull Capital" class="h-12 w-auto object-contain" />
+            </div>
+            <div>
+              <span class="inline-block px-3 py-1 text-xs font-semibold tracking-wider uppercase bg-[#28A745]/20 text-emerald-300 border border-emerald-400/30 rounded-full">
+                Est. 18 August 2025
+              </span>
+              <h3 class="text-lg font-bold text-white mt-1">CASHBULL CAPITAL</h3>
+              <p class="text-xs text-slate-300">Headquartered in Jaipur, Rajasthan</p>
+            </div>
+          </div>
+
+          <!-- Mission Highlight Box -->
+          <div class="relative z-10 bg-white/10 backdrop-blur-sm rounded-2xl p-5 border border-white/15 mb-6">
+            <p class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-1.5">
+              Our Mission
+            </p>
+            <p class="text-sm text-slate-100 leading-relaxed">
+              "Our mission is to provide customer-centric financial services while maintaining trust, integrity and professionalism in everything we do."
+            </p>
+          </div>
+
+          <!-- Core Strengths Grid -->
+          <div class="relative z-10 grid grid-cols-2 gap-3.5 pt-2">
+            <div class="bg-white/5 rounded-2xl p-4 border border-white/10">
+              <p class="text-sm font-bold text-emerald-400">Lending Operations</p>
+              <p class="text-xs text-slate-300 mt-1">Years of practical credit & disbursal expertise</p>
+            </div>
+            <div class="bg-white/5 rounded-2xl p-4 border border-white/10">
+              <p class="text-sm font-bold text-white">Risk Management</p>
+              <p class="text-xs text-slate-300 mt-1">Responsible & transparent underwriting</p>
+            </div>
+            <div class="bg-white/5 rounded-2xl p-4 border border-white/10">
+              <p class="text-sm font-bold text-white">Customer First</p>
+              <p class="text-xs text-slate-300 mt-1">Dedicated relationship management</p>
+            </div>
+            <div class="bg-white/5 rounded-2xl p-4 border border-white/10">
+              <p class="text-sm font-bold text-rose-400">Jaipur HQ</p>
+              <p class="text-xs text-slate-300 mt-1">Serving individuals & local communities</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Column: Exact Company Story & Core Values -->
+      <div class="lg:col-span-7">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-50 border border-blue-100 text-[#002D72] text-xs font-bold uppercase tracking-wider mb-4">
+          <span class="w-2 h-2 rounded-full bg-[#28A745]"></span>
+          About Cashbull Capital
+        </div>
+
+        <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 leading-tight mb-5">
+          Empowering Individuals, Businesses & Communities Through <span class="text-[#002D72]">Responsible Finance</span>
+        </h2>
+
+        <div class="space-y-4 text-slate-600 text-base leading-relaxed mb-7">
+          <p>
+            Established on <strong>18 August 2025</strong>, <strong>CASHBULL CAPITAL</strong> is a progressive financial services company headquartered in <strong>Jaipur, Rajasthan</strong>.
+          </p>
+
+          <p>
+            Our organization is built upon years of practical experience in <strong>finance, lending operations, customer relationship management and risk management</strong>.
+          </p>
+
+          <p>
+            We believe finance is more than money—it is an opportunity to empower individuals, businesses and communities through <strong>transparent and responsible financial solutions</strong>.
+          </p>
+
+          <div class="p-4 rounded-2xl bg-slate-50 border-l-4 border-[#002D72] text-slate-700 font-medium">
+            Our mission is to provide customer-centric financial services while maintaining trust, integrity and professionalism in everything we do.
+          </div>
+        </div>
+
+        <!-- 3 Core Pillars -->
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-8">
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+            <h4 class="font-bold text-[#002D72] text-sm mb-1">Trust & Transparency</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Clear terms, honest guidance, and responsible lending solutions with zero hidden surprises.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+            <h4 class="font-bold text-[#28A745] text-sm mb-1">Practical Expertise</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Backed by deep experience in lending operations, CRM, and sound risk management.
+            </p>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-200/80">
+            <h4 class="font-bold text-[#E11D48] text-sm mb-1">Community Empowerment</h4>
+            <p class="text-xs text-slate-600 leading-relaxed">
+              Helping individuals and growing enterprises unlock sustainable financial progress.
+            </p>
+          </div>
+        </div>
+
+   
+      </div>
+
+    </div>
+  </div>
+</section>
+    <!-- ==================== COMPREHENSIVE FOOTER ==================== -->
+	
+    <footer class="bg-navy-950 text-slate-300 pt-16 pb-8 border-t border-navy-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 pb-12 border-b border-navy-800">
+                
+                <!-- Brand Info with Cashbull Logo -->
+                <div class="col-span-2 lg:col-span-2 space-y-4 pr-4">
+                    <div class="flex items-center gap-3">
+                        <div class="bg-white p-2 rounded-xl shadow-md inline-flex items-center justify-center">
+                            <img src="logo.png" alt="Cashbull Capital Research Logo" class="h-11 w-auto object-contain"
+                                 onerror="this.onerror=null; this.src='https://placehold.co/180x64/ffffff/002D72?text=CASHBULL';">
+                        </div>
+                        <div>
+                            <span class="font-display font-extrabold text-xl text-white block leading-none">CASHBULL</span>
+                            <span class="text-[10px] font-bold uppercase tracking-widest text-crimson-500 block mt-1">Capital Research</span>
+                        </div>
+                    </div>
+                    <p class="text-xs sm:text-sm text-slate-400 leading-relaxed max-w-sm">
+                        Cashbull Capital Research is India's trusted financial products & loan distribution marketplace, 
+						empowering retail borrowers and MSMEs with transparent access to MicroFinance.
+                    </p>
+                    <div class="text-xs text-slate-400 space-y-1">
+                        <p><i class="fa-solid fa-location-dot text-emerald-400 mr-2"></i>Manglam Tower, Kanta Chauraha, Opposite SK 99 Store, Jhotwara, Jaipur, Rajasthan – 302012, India.</p>
+                        <p><i class="fa-solid fa-envelope text-emerald-400 mr-2"></i>info@cashbull.in</p>
+                    </div>
+                </div>
+
+                <!-- Loan Products -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-4">Loan Products</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><button onclick="openEligibilityModal('Personal Loan')" class="hover:text-emerald-400 transition">Personal Loan</button></li>
+                        <li><button onclick="openEligibilityModal('Home Loan')" class="hover:text-emerald-400 transition">Home Loan</button></li>
+                        <li><button onclick="openEligibilityModal('Business Loan')" class="hover:text-emerald-400 transition">Business Loan</button></li>
+                        <li><button onclick="openEligibilityModal('Loan Against Property')" class="hover:text-emerald-400 transition">Loan Against Property</button></li>
+                       
+                        <li><button onclick="openEligibilityModal('Gold Loan')" class="hover:text-emerald-400 transition">Gold Loan</button></li>
+                    </ul>
+                </div>
+
+                <!-- Calculators & Tools -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-4">Tools & Resources</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><a href="#calculator-section" class="hover:text-emerald-400 transition">Check Loan Status</a></li>
+                        <li><a href="#calculator-section" class="hover:text-emerald-400 transition">Home Loan EMI Calculator</a></li>
+                    </ul>
+                </div>
+
+                <!-- Loans By City -->
+                <div>
+                    <h4 class="font-display font-bold text-white text-sm mb-4">Loans Across India</h4>
+                    <ul class="space-y-2.5 text-xs">
+                        <li><button onclick="openEligibilityModal('Personal Loan')" class="hover:text-emerald-400 transition"><a href="privacy-policy.html"> Privacy Policy </a></button></li>
+                        <li><button onclick="openEligibilityModal('Personal Loan')" class="hover:text-emerald-400 transition"><a href="terms-conditions.html"> Terms of Use </a></button></li>
+                        <li><button onclick="openEligibilityModal('Home Loan')" class="hover:text-emerald-400 transition"><a href="cancellation-refund.html">   Cancellation & Refund Policy</button></li>
+                        
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Regulatory Disclaimer -->
+            <div class="pt-8 text-[11px] text-slate-500 space-y-3">
+                <p>
+                    <strong>Disclaimer:</strong> CASHBULL CAPITAL provides financial assistance, consultancy and facilitation services as applicable. Loan approval, eligibility, interest rates, documentation and disbursement are subject to the policies and final decision of the respective lending institution. Services are offered in accordance with applicable laws and regulatory requirements.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-between gap-2 pt-2 text-slate-400">
+                    <p>© 2026 Cashbull Capital Research. All Rights Reserved.</p>
+                   
+                </div>
+            </div>
+        </div>
+    </footer>
+
+   
+
+    <!-- ==================== JAVASCRIPT LOGIC ==================== -->
+    <script>
+        // Format numbers in Indian Numbering System (Lakhs / Crores)
+        function formatINR(num) {
+            return Math.round(num).toLocaleString('en-IN');
+        }
+
+        // Toggle Mobile Menu
+        function toggleMobileMenu() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        }
+
+        // Hero Product Tab Switcher
+        let currentHeroProduct = 'Personal Loan';
+        function selectHeroProduct(productName, rate, maxAmt) {
+            currentHeroProduct = productName;
+            document.getElementById('hero-card-title').textContent = `Check ${productName} Offers`;
+            document.getElementById('hero-card-rate').textContent = rate;
+            document.getElementById('hero-card-max').textContent = `Up to ${maxAmt}`;
+
+            // Update active tab styling
+            const tabs = document.querySelectorAll('.hero-tab');
+            tabs.forEach(tab => {
+                const tabText = tab.textContent.trim();
+                if (tabText.toLowerCase().includes(productName.toLowerCase().replace('card', 'cards'))) {
+                    tab.classList.remove('bg-white/10', 'border', 'border-white/15');
+                    tab.classList.add('bg-emerald-500', 'shadow-lg', 'shadow-emerald-500/25');
+                } else {
+                    tab.classList.add('bg-white/10', 'border', 'border-white/15');
+                    tab.classList.remove('bg-emerald-500', 'shadow-lg', 'shadow-emerald-500/25');
+                }
+            });
+        }
+
+        // Handle Hero Quick Lead Capture Form
+        function handleHeroQuickSubmit(e) {
+            e.preventDefault();
+            const amt = document.getElementById('hero-loan-amt').value;
+            const emp = document.getElementById('hero-emp-type').value;
+            const city = document.getElementById('hero-city').value;
+            const mob = document.getElementById('hero-mobile').value;
+
+            openEligibilityModal(currentHeroProduct);
+            document.getElementById('modal-loan-amount').value = amt;
+            document.getElementById('modal-emp-type').value = emp;
+            document.getElementById('modal-city').value = city;
+            document.getElementById('modal-mobile').value = mob;
+        }
+
+        // Product Grid Filter
+        function filterProducts(category) {
+            const cards = document.querySelectorAll('.product-card');
+            const btns = document.querySelectorAll('.product-filter-btn');
+
+            btns.forEach(btn => {
+                btn.classList.remove('bg-white', 'text-navy-900', 'shadow-sm');
+                btn.classList.add('text-slate-600');
+            });
+
+            const activeBtn = document.getElementById(`filter-${category}`);
+            if (activeBtn) {
+                activeBtn.classList.add('bg-white', 'text-navy-900', 'shadow-sm');
+                activeBtn.classList.remove('text-slate-600');
+            }
+
+            cards.forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.classList.remove('hidden');
+                } else {
+                    card.classList.add('hidden');
+                }
+            });
+        }
+
+        // ==================== EMI CALCULATOR LOGIC ====================
+        function calculateEMI() {
+            const P = parseFloat(document.getElementById('emi-amount').value);
+            const annualRate = parseFloat(document.getElementById('emi-rate').value);
+            const years = parseInt(document.getElementById('emi-tenure').value);
+
+            const r = annualRate / 12 / 100;
+            const n = years * 12;
+
+            // Standard EMI Formula: [P x R x (1+R)^N] / [(1+R)^N - 1]
+            const emi = (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+            const totalPayable = emi * n;
+            const totalInterest = totalPayable - P;
+
+            // Update Text Outputs
+            document.getElementById('emi-amount-display').textContent = formatINR(P);
+            document.getElementById('emi-rate-display').textContent = annualRate.toFixed(2);
+            document.getElementById('emi-tenure-display').textContent = years;
+
+            document.getElementById('emi-monthly-result').textContent = formatINR(emi);
+            document.getElementById('emi-principal-result').textContent = formatINR(P);
+            document.getElementById('emi-interest-result').textContent = formatINR(totalInterest);
+            document.getElementById('emi-total-result').textContent = formatINR(totalPayable);
+
+            // Update Donut Chart SVG
+            const principalPct = Math.round((P / totalPayable) * 100);
+            document.getElementById('emi-principal-pct').textContent = `${principalPct}%`;
+
+            const circumference = 251.2; // 2 * PI * 40
+            const offset = circumference - (principalPct / 100) * circumference;
+            document.getElementById('emi-donut-principal').style.strokeDashoffset = offset;
+        }
+
+        let currentCalcProduct = 'Personal Loan';
+        function setCalcPreset(amount, rate, years, productName) {
+            currentCalcProduct = productName;
+            document.getElementById('emi-amount').value = amount;
+            document.getElementById('emi-rate').value = rate;
+            document.getElementById('emi-tenure').value = years;
+            calculateEMI();
+        }
+
+        function applyFromCalculator() {
+            const amount = document.getElementById('emi-amount').value;
+            openEligibilityModal(currentCalcProduct);
+            document.getElementById('modal-loan-amount').value = amount;
+        }
+
+        // ==================== MODAL CONTROLLERS ====================
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal(id) {
+            const modal = document.getElementById(id);
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // Open Eligibility Modal & Reset to Step 1
+        function openEligibilityModal(productName) {
+            resetEligibilityModal();
+            document.getElementById('modal-loan-title').textContent = `${productName} Eligibility`;
+            const select = document.getElementById('modal-product-select');
+            for (let opt of select.options) {
+                if (opt.value === productName) {
+                    opt.selected = true;
+                    break;
+                }
+            }
+            openModal('eligibility-modal');
+        }
+
+        function resetEligibilityModal() {
+            document.getElementById('eligibility-step-1').classList.remove('hidden');
+            document.getElementById('eligibility-step-2').classList.add('hidden');
+            document.getElementById('eligibility-step-3').classList.add('hidden');
+        }
+
+        // Generate Dynamic Bank Offers Based on User Input
+        function generateBankOffers(e) {
+            e.preventDefault();
+            const product = document.getElementById('modal-product-select').value;
+            const amount = parseFloat(document.getElementById('modal-loan-amount').value);
+            const income = parseFloat(document.getElementById('modal-monthly-income').value);
+            const userName = document.getElementById('modal-full-name').value;
+
+            // Base rate adjustment by product
+            const baseRates = {
+                'Home Loan': 8.35,
+                'Car Loan': 8.75,
+                'Gold Loan': 8.80,
+                'Loan Against Property': 9.15,
+                'Education Loan': 9.50,
+                'Personal Loan': 10.49,
+                'Business Loan': 11.25,
+                'Credit Card': 0
+            };
+            const base = baseRates[product] || 10.50;
+            const defaultTenureMonths = product === 'Home Loan' ? 240 : (product === 'Loan Against Property' ? 180 : 60);
+
+            function calcOfferEmi(rateVal) {
+                if (rateVal <= 0) return '₹0 / mo';
+                const r = rateVal / 12 / 100;
+                const emi = (amount * r * Math.pow(1 + r, defaultTenureMonths)) / (Math.pow(1 + r, defaultTenureMonths) - 1);
+                return '₹' + formatINR(emi) + ' / mo';
+            }
+
+            const bankOffers = [
+                {
+                    bank: 'HDFC Bank',
+                    badge: 'Best Overall',
+                    color: 'bg-blue-900',
+                    initial: 'H',
+                    roi: (base).toFixed(2) + '% p.a.',
+                    emi: calcOfferEmi(base),
+                    fee: '₹999 + GST',
+                    chance: income >= 50000 ? '98% High' : '89% Good'
+                },
+                {
+                    bank: 'ICICI Bank',
+                    badge: '2-Hr Disbursal',
+                    color: 'bg-orange-600',
+                    initial: 'i',
+                    roi: (base + 0.25).toFixed(2) + '% p.a.',
+                    emi: calcOfferEmi(base > 0 ? base + 0.25 : 0),
+                    fee: '0.50% of Loan',
+                    chance: '95% High'
+                },
+                {
+                    bank: 'Axis Bank',
+                    badge: 'Zero Prepayment',
+                    color: 'bg-rose-800',
+                    initial: 'A',
+                    roi: (base + 0.40).toFixed(2) + '% p.a.',
+                    emi: calcOfferEmi(base > 0 ? base + 0.40 : 0),
+                    fee: '₹1,499 + GST',
+                    chance: '92% High'
+                },
+                {
+                    bank: 'IDFC FIRST Bank',
+                    badge: '100% Paperless',
+                    color: 'bg-red-800',
+                    initial: 'ID',
+                    roi: (base + 0.55).toFixed(2) + '% p.a.',
+                    emi: calcOfferEmi(base > 0 ? base + 0.55 : 0),
+                    fee: 'Nil Processing Fee',
+                    chance: '94% High'
+                }
+            ];
+
+            document.getElementById('matched-offers-heading').textContent = `Offers for ${userName} (₹${formatINR(amount)})`;
+
+            const container = document.getElementById('matched-banks-container');
+            container.innerHTML = bankOffers.map(offer => `
+                <div class="p-4 rounded-2xl border border-slate-200 hover:border-emerald-500 transition flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-slate-50/60">
+                    <div class="flex items-center gap-3.5">
+                        <div class="w-11 h-11 rounded-xl ${offer.color} text-white font-display font-bold flex items-center justify-center shrink-0">
+                            ${offer.initial}
+                        </div>
+                        <div>
+                            <div class="flex items-center gap-2">
+                                <span class="font-display font-bold text-navy-900">${offer.bank}</span>
+                                <span class="px-2 py-0.5 text-[10px] font-bold bg-emerald-100 text-emerald-700 rounded-md">${offer.badge}</span>
+                            </div>
+                            <div class="text-xs text-slate-500 mt-1 flex flex-wrap gap-x-3">
+                                <span>ROI: <strong class="text-navy-900">${offer.roi}</strong></span>
+                                <span>Est. EMI: <strong class="text-navy-900">${offer.emi}</strong></span>
+                                <span>Fee: <strong>${offer.fee}</strong></span>
+                                <span class="text-emerald-600 font-semibold">Approval: ${offer.chance}</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button onclick="confirmBankSelection('${offer.bank}', '${product}', ${amount})"
+                        class="px-4 py-2.5 rounded-xl bg-navy-900 hover:bg-emerald-600 text-white text-xs font-bold transition shrink-0">
+                        Select Offer
+                    </button>
+                </div>
+            `).join('');
+
+            document.getElementById('eligibility-step-1').classList.add('hidden');
+            document.getElementById('eligibility-step-2').classList.remove('hidden');
+        }
+
+        function confirmBankSelection(bankName, product, amount) {
+            const randomId = 'CB-' + new Date().getFullYear() + '-' + Math.floor(10000 + Math.random() * 90000);
+            document.getElementById('generated-ref-id').textContent = randomId;
+            document.getElementById('application-confirm-text').innerHTML =
+                `Your <strong>${product}</strong> request of <strong>₹${formatINR(amount)}</strong> with <strong>${bankName}</strong> has been initiated via Cashbull Capital Research. A dedicated relationship manager will assist you with digital KYC shortly.`;
+
+            document.getElementById('eligibility-step-2').classList.add('hidden');
+            document.getElementById('eligibility-step-3').classList.remove('hidden');
+        }
+
+        // CIBIL Modal Logic
+        function openCibilModal() {
+            document.getElementById('cibil-form-view').classList.remove('hidden');
+            document.getElementById('cibil-result-view').classList.add('hidden');
+            openModal('cibil-modal');
+        }
+
+        function calculateMockCibil(e) {
+            e.preventDefault();
+            const name = document.getElementById('cibil-name').value.trim().split(' ')[0];
+            const score = Math.floor(765 + Math.random() * 55); // Realistic high Indian CIBIL score (765 - 820)
+            document.getElementById('cibil-user-greeting').textContent = `Congratulations, ${name}!`;
+            document.getElementById('cibil-score-number').textContent = score;
+            document.getElementById('cibil-form-view').classList.add('hidden');
+            document.getElementById('cibil-result-view').classList.remove('hidden');
+        }
+
+        // DSA Modal Logic
+        function openDsaModal() {
+            document.getElementById('dsa-form-container').classList.remove('hidden');
+            document.getElementById('dsa-success-container').classList.add('hidden');
+            openModal('dsa-modal');
+        }
+
+        function submitDsaForm(e) {
+            e.preventDefault();
+            document.getElementById('dsa-form-container').classList.add('hidden');
+            document.getElementById('dsa-success-container').classList.remove('hidden');
+        }
+
+        // Track Modal Logic
+        function openTrackModal() {
+            document.getElementById('track-result-box').classList.add('hidden');
+            openModal('track-modal');
+        }
+
+        function trackApplicationStatus(e) {
+            e.preventDefault();
+            document.getElementById('track-result-box').classList.remove('hidden');
+        }
+
+        // Initialize Calculator on Page Load
+        window.addEventListener('DOMContentLoaded', () => {
+            calculateEMI();
+        });
+    </script>
+</body>
+</html>
